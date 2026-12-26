@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | Productivity Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+
+        <aside class="sidebar">
+            <h1 class="logo">TaskFlow<span>.</span></h1>
+
+            <p class="menu-title">MENU</p>
+
+            <nav>
+                <a href="#" class="nav-link active">▦ Dashboard</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <p>Stay focused.</p>
+                <small>One task at a time.</small>
+            </div>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <p class="welcome">WORKSPACE</p>
+                    <h2>My Dashboard</h2>
+                </div>
+
+                <button id="themeBtn" class="theme-btn">
+                    🌙 Dark Mode
+                </button>
+            </header>
+
+            <section class="hero">
+                <div>
+                    <p>YOUR PRODUCTIVITY SPACE</p>
+                    <h2>Make today count.</h2>
+                    <span>Organize your work and achieve your goals.</span>
+                </div>
+            </section>
+
+            <section class="stats">
+
+                <div class="stat-card">
+                    <p>Total Tasks</p>
+                    <h2 id="totalTasks">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Completed</p>
+                    <h2 id="completedTasks">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Remaining</p>
+                    <h2 id="remainingTasks">0</h2>
+                </div>
+
+            </section>
+
+            <section class="progress-card">
+                <div class="progress-info">
+                    <h3>Overall Progress</h3>
+                    <span id="progressText">0%</span>
+                </div>
+
+                <div class="progress-bar">
+                    <div id="progressFill"></div>
+                </div>
+            </section>
+
+            <section class="task-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>My Tasks</h2>
+                        <p>Manage your daily activities.</p>
+                    </div>
+                </div>
+
+                <div class="task-form">
+                    <input
+                        type="text"
+                        id="taskInput"
+                        placeholder="What needs to be done?"
+                    >
+
+                    <select id="priorityInput">
+                        <option value="Low">Low</option>
+                        <option value="Medium" selected>Medium</option>
+                        <option value="High">High</option>
+                    </select>
+
+                    <button id="addTaskBtn">+ Add Task</button>
+                </div>
+
+                <div class="tools">
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search tasks..."
+                    >
+
+                    <select id="filterInput">
+                        <option value="All">All Tasks</option>
+                        <option value="Active">Active</option>
+                        <option value="Completed">Completed</option>
+                    </select>
+                </div>
+
+                <ul id="taskList"></ul>
+
+                <p id="emptyMessage">No tasks found. Add your first task!</p>
+
+            </section>
+
+            <footer>
+                Made with focus. © 2026 TaskFlow
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
